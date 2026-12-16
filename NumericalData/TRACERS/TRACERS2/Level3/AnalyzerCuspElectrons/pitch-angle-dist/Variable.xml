@@ -90,7 +90,7 @@
       <AccessURL>
         <Name>CDAWeb</Name>
         <URL>https://cdaweb.gsfc.nasa.gov/cgi-bin/eval2.cgi?dataset=TS2_L3_ACE_PITCH-ANGLE-DIST&amp;index=sp_phys</URL>
-        <ProductKey>ts2_l3_ace_pitch-angle-dist</ProductKey>
+        <ProductKey>TS2_L3_ACE_PITCH-ANGLE-DIST</ProductKey>
         <Description>Access to ASCII, CDF, and plots via NASA/GSFC CDAWeb</Description>
       </AccessURL>
       <Format>CDF</Format>
@@ -105,7 +105,7 @@
         <Name>CDAWeb HAPI Server</Name>
         <URL>https://cdaweb.gsfc.nasa.gov/hapi</URL>
         <Style>HAPI</Style>
-        <ProductKey>ts2_l3_ace_pitch-angle-dist</ProductKey>
+        <ProductKey>TS2_L3_ACE_PITCH-ANGLE-DIST</ProductKey>
         <Description>Web Service to this product using the HAPI interface</Description>
       </AccessURL>
       <Format>CSV</Format>
